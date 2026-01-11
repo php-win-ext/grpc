@@ -5400,7 +5400,6 @@ libs:
   - absl/types:span
   - absl/utility:utility
   - protobuf
-  - protoc
 - name: grpcpp_channelz
   build: all
   language: c++
@@ -8813,7 +8812,6 @@ targets:
   - absl/functional:overload
   - absl/strings:charset
   - grpcpp_channelz
-  - protoc
   - grpc_test_util
   platforms:
   - linux
@@ -9129,7 +9127,6 @@ targets:
   - absl/container:fixed_array
   - absl/functional:overload
   - absl/strings:charset
-  - protoc
   - grpc++_test_util
 - name: client_auth_filter_test
   gtest: true
@@ -14627,7 +14624,6 @@ targets:
   - absl/functional:overload
   - absl/strings:charset
   - grpc++_reflection
-  - protoc
   - grpc++_test_config
   - grpc++_test_util
   platforms:
@@ -17712,7 +17708,6 @@ targets:
   - absl/functional:overload
   - absl/strings:charset
   - grpc++
-  - protoc
   - grpc_test_util
   platforms:
   - linux
@@ -27196,7 +27191,6 @@ targets:
   - absl/functional:overload
   - absl/strings:charset
   - grpc++
-  - protoc
   - grpc_test_util
   uses_polling: false
 - name: xds_bootstrap_test
@@ -28168,7 +28162,6 @@ targets:
   - absl/functional:overload
   - absl/strings:charset
   - grpc++
-  - protoc
   - grpc_test_util
   uses_polling: false
 - name: xds_core_end2end_test
@@ -29502,7 +29495,6 @@ targets:
   - absl/functional:overload
   - absl/strings:charset
   - grpc++
-  - protoc
   - grpc_test_util
   uses_polling: false
 - name: xds_lb_policy_registry_test
@@ -29630,7 +29622,6 @@ targets:
   - absl/functional:overload
   - absl/strings:charset
   - grpc++
-  - protoc
   - grpc_test_util
   uses_polling: false
 - name: xds_listener_resource_type_test
@@ -29774,7 +29765,6 @@ targets:
   - absl/functional:overload
   - absl/strings:charset
   - grpc++
-  - protoc
   - grpc_test_util
   uses_polling: false
 - name: xds_matcher_parse_test
@@ -30983,7 +30973,6 @@ targets:
   - absl/functional:overload
   - absl/strings:charset
   - grpc++
-  - protoc
   - grpc_test_util
   uses_polling: false
 - name: xds_routing_end2end_test
